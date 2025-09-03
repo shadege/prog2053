@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Lab 2 – Josef Guntveit</title>
+</head>
+<body>
+    <nav>
+        <ul type="disc" style="list-style-type: none; margin:0; padding:0;">
+            <li style="display:inline;margin-right:20px;"><a href="#task1">Task 1</a></li>
+            <li style="display:inline;margin-right:20px;"><a href="#task2">Task 2</a></li>
+            <li style="display:inline;margin-right:20px;"><a href="#task3">Task 3</a></li>
+            <li style="display:inline;margin-right:20px;"><a href="#task4">Task 4</a></li>
+            <li style="display:inline;margin-right:20px;"><a href="#task5">Task 5</a></li>
+        </ul>
+    </nav>
+    <h1>Lab 2 – Josef Guntveit</h1>
+    <hr>
+    <div>
+        <h2 id="task1">Task 1 - Paragraphs and links</h2>
+            <p align="left">Some paragraph about a very interesting topic I love way too much.</p>
+            <p align="center">I love this thing even more.</p>
+            <p align="right">But this is my favorite thing in the entire world.</p>
+            <p align="left">Here is a link to my favorite website YouTube. This link will open in this tab.</p>
+            <p align="left"><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_self">YouTube</a></p>
+            <p align="right">Here is a link to my favorite search engine Google. This link will open a new tab.</p>
+            <p align="right"><a href="https://www.google.com" target="_blank">Google</a></p>
+    </div>
+    <hr>
+    <div>
+    <h2 id="task2">Task 2 - Lists</h2>
+        <h3>Ordered List</h3>
+                <ol>
+                    <li>First item</li>
+                    <li>Second item</li>
+                    <li>Third item</li>
+                    <li>Fourth item</li>
+                    <li>Fifth item</li>
+                </ol>
+                <ol start="10" type="a" reversed>
+                    <li>First item</li>
+                    <li>Second item</li>
+                    <li>Third item</li>
+                    <li>Fourth item</li>
+                    <li>Fifth item</li>
+                </ol>
+        <h3>Unordered List</h3>
+                <ul type="square" compact>
+                    <li>First item</li>
+                    <li>Second item</li>
+                    <li>Third item</li>
+                    <li>Fourth item</li>
+                </ul>
+    </div>
+    <hr>
+    <div>
+    <h2 id="task3">Task 3 - Images</h2>
+        <div><img src="https://d2zp5xs5cp8zlg.cloudfront.net/image-79322-340.jpg" alt="Cat reaching tongue" width="300" height="200"
+            border="2" align="left"></div><br><br><br><br><br><br><br><br><br><br><br>
+        <p align="left">This is an image of a cat reaching its tongue out.</p>
+        <br>
+        <p align="right"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1024px-The_Earth_seen_from_Apollo_17.jpg" alt="Earth from space" width="300" height="300" border="0" align="right">
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>This is an image of Earth from space.</p>
+        
+    </div>
+    <hr>
+    <div>
+    <h2 id="task4">Task 4 - Tables</h2><br><br>
+        <table border="1" align="center">
+            <caption><b>Mini Schedule - Lab2</b></caption>
+            <tbody>
+                <tr>
+                    <td><b>Time</b></td>
+                    <td><b>Task</b></td>
+                    <td><b>Location</b></td>
+                </tr>
+                <tr>
+                    <td>15:00</td>
+                    <td>Read on HTML</td>
+                    <td>K102</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">16:00</td>
+                    <td>Read on CSS</td>
+                    <td>A402</td>
+                </tr>
+                <tr>
+                    <td>Attend lecture</td>
+                    <td>S206</td>
+                </tr>
+                <tr>
+                    <td colspan="3" align="center">End of Schedule</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <div>
+        <h2 id="task5">Task 5 - Simple Buttons & Events</h2><br><br>
+            <span>
+                <button type="button" onclick="alert('Hello!')">Click me!</button>
+            </span>
+            <span>
+                <button type="button" onmouseover="this.innerText='Hello!'" onmouseout="this.innerText='Hover over me!'">Hover over me!</button>
+            </span>
+            <span>
+                <button type="button" onfocus="this.innerText='Nothing to see here!'" onblur="this.innerText='Focus on me!'">Focus on me!</button>
+            </span>
+    </div>
+</body>
+</html>
